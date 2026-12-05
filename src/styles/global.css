@@ -202,7 +202,14 @@ a:focus-visible {
 }
 
 @media (max-width: 860px) {
-	.nav a:not(.btn) {
+	.nav a:not(.btn):not(.nav-kit) {
+		display: none;
+	}
+}
+
+/* DreamKit stays visible on tablets and larger phones; hidden only where the header gets tight */
+@media (max-width: 520px) {
+	.nav .nav-kit {
 		display: none;
 	}
 }
