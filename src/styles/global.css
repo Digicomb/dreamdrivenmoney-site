@@ -768,3 +768,148 @@ a:focus-visible {
 	color: var(--muted);
 	font-size: 0.95rem;
 }
+
+/* DreamKit: free planners */
+.kit {
+	display: grid;
+	grid-template-columns: 1.1fr 0.9fr;
+	gap: 56px;
+	align-items: center;
+}
+
+.kit-points {
+	list-style: none;
+	padding: 0;
+	margin: 28px 0 0;
+	display: grid;
+	gap: 20px;
+}
+
+.kit-points li {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+}
+
+.kit-points .icon-badge {
+	flex: none;
+	width: 44px;
+	height: 44px;
+	margin: 0;
+}
+
+.kit-points h3 {
+	font-size: 1.05rem;
+	margin: 2px 0 4px;
+}
+
+.kit-points p {
+	margin: 0;
+	color: var(--muted);
+}
+
+.kit-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px 18px;
+	margin-top: 30px;
+}
+
+.kit-note {
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+
+.kit-preview {
+	display: flex;
+	flex-direction: column;
+	padding: 30px 28px 24px;
+	border-radius: var(--radius);
+	color: #fff;
+	text-decoration: none;
+	background:
+		radial-gradient(ellipse at 85% 110%, rgba(232, 169, 79, 0.4), transparent 55%),
+		linear-gradient(160deg, var(--slate), var(--night));
+	box-shadow: 0 18px 40px rgba(29, 51, 64, 0.18);
+	transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.kit-preview:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 22px 46px rgba(29, 51, 64, 0.24);
+}
+
+.kit-preview:focus-visible {
+	outline: 3px solid var(--gold);
+	outline-offset: 3px;
+}
+
+.kit-preview-name {
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--gold-light);
+}
+
+.kit-preview-num {
+	font-family: var(--serif);
+	font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+	margin-top: 10px;
+	line-height: 1.15;
+}
+
+.kit-preview-sub {
+	color: rgba(255, 255, 255, 0.78);
+	margin-top: 6px;
+}
+
+.kit-bars {
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 10px;
+	height: 170px;
+	margin-top: 26px;
+	padding-bottom: 22px;
+}
+
+.kit-bar {
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+}
+
+.kit-bar-fill {
+	display: block;
+	width: 100%;
+	border-radius: 6px 6px 2px 2px;
+	background: linear-gradient(180deg, var(--gold-light), var(--gold));
+}
+
+.kit-bar-label {
+	position: absolute;
+	left: 50%;
+	bottom: -22px;
+	transform: translateX(-50%);
+	font-size: 0.75rem;
+	color: rgba(255, 255, 255, 0.7);
+	white-space: nowrap;
+}
+
+.kit-preview-foot {
+	margin-top: 14px;
+	font-size: 0.8rem;
+	color: rgba(255, 255, 255, 0.6);
+}
+
+#dreamkit + #about {
+	border-top: 1px solid var(--line);
+}
+
+@media (max-width: 860px) {
+	.kit {
+		grid-template-columns: 1fr;
+		gap: 40px;
+	}
+}
